@@ -144,6 +144,28 @@ The project focuses on:
 
 ---
 
+---
+
+## 📸 StudioFlow Screenshots
+
+Explore the StudioFlow application interface and its business management features.
+
+### Screenshot 1
+![StudioFlow Screenshot 1](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF1.png)
+
+### Screenshot 2
+![StudioFlow Screenshot 2](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF2.png)
+
+### Screenshot 3
+![StudioFlow Screenshot 3](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF3.png)
+
+### Screenshot 4
+![StudioFlow Screenshot 4](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF4.png)
+
+### Screenshot 5
+![StudioFlow Screenshot 5](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF5.png)
+
+
 ## 👩‍💻 Developer
 
 **Cindy Swigelaar**
