@@ -144,8 +144,6 @@ The project focuses on:
 
 ---
 
----
-
 ## 📸 StudioFlow Screenshots
 
 Explore the StudioFlow application interface and its business management features.
@@ -166,7 +164,7 @@ Explore the StudioFlow application interface and its business management feature
 ![StudioFlow Screenshot 5](https://raw.githubusercontent.com/Cindy3885/Studio-Flow-Beauty-and-Wellness-Management-Software/main/SF5.png)
 
 
-## 👩‍💻 Developer
+## Copyright
 
 **Cindy Swigelaar**
 
@@ -176,6 +174,4 @@ Developing practical digital solutions that help businesses work smarter through
 
 ---
 
-## 🔖 Tags
 
-#StudioFlow #BusinessManagement #SalonManagement #BeautyBusiness #AppointmentManagement #CustomerManagement #BusinessAutomation #Cloudflare #CloudflareWorkers #CloudflareD1 #WebApplication #ProgressiveWebApp #FinFlow #BusinessSoftware #DigitalSolutions
