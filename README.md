@@ -51,8 +51,8 @@ From customer records and appointments to invoicing, stock control and business 
 - CSV data import functionality.
 - Support for bringing existing business information into the platform.
 
-### 🤖 Kent AI Assistant
-- An AI assistant integrated into the StudioFlow experience.
+### 🤖 Kent Built in Helper/ Assistant
+- A built in helper assistant (not AI) integrated into the StudioFlow experience.
 - Designed to support users with business-related assistance.
 
 ### 📱 Progressive Web App
